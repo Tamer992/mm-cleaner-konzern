@@ -27,7 +27,17 @@
   };
   menue.inert = true; mega.inert = true;
   knopf.addEventListener('click', () => setMenue(knopf.getAttribute('aria-expanded') !== 'true'));
-  megaKnopf.addEventListener('click', () => setMega(megaKnopf.getAttribute('aria-expanded') !== 'true'));
+  // Mit Maus öffnet das Feld beim Überfahren wie bei Ankatec, ein Mausklick schließt es dann nicht wieder
+  const maus = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  megaKnopf.addEventListener('click', (e) => setMega(maus && e.detail ? true : megaKnopf.getAttribute('aria-expanded') !== 'true'));
+  if (maus) {
+    let zu;
+    const bleib = () => clearTimeout(zu);
+    const gleich = () => { bleib(); zu = setTimeout(() => setMega(false), 180); };
+    megaKnopf.addEventListener('pointerenter', () => { bleib(); setMega(true); });
+    [megaKnopf, mega].forEach((el) => el.addEventListener('pointerleave', gleich));
+    mega.addEventListener('pointerenter', bleib);
+  }
   d.addEventListener('keydown', (e) => { if (e.key === 'Escape') { setMenue(false); setMega(false); } });
   d.addEventListener('click', (e) => { if (!e.target.closest('.nav__mega, .mega')) setMega(false); });
   kopf.addEventListener('focusout', (e) => { if (!kopf.contains(e.relatedTarget)) setMega(false); });

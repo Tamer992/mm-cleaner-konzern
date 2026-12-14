@@ -177,7 +177,7 @@ const kontaktband = `
       </div>
       <div class="kontaktband__rechts">
         <a class="kontaktband__nummer" href="tel:+4917658862041">0176 58862041</a>
-        <a class="btn" href="#kontakt"><span>Angebot anfordern</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6H17M12 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <a class="btn" href="#kontakt"><span>Angebot anfragen</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6H17M12 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
       </div>
     </div>
   </section>`;
@@ -192,7 +192,7 @@ for (const L of LEISTUNGEN) {
         <h1 id="h1">${L.name} in Philippsburg und Umgebung</h1>
         <p class="subhero__lead">${L.lead}</p>
         <div class="hero__knoepfe">
-          <a class="btn" href="#kontakt"><span>Angebot anfordern</span>${SVG_PFEIL.replace('stroke-width="1.6"', 'stroke-width="1.8"')}</a>
+          <a class="btn" href="#kontakt"><span>Angebot anfragen</span>${SVG_PFEIL.replace('stroke-width="1.6"', 'stroke-width="1.8"')}</a>
           <a class="btn btn--linie btn--tel" href="tel:+4917658862041"><span>0176 58862041</span></a>
         </div>
       </div>
@@ -258,7 +258,7 @@ ${kontaktband}`;
     <section class="subhero subhero--text wrap" aria-labelledby="h1">
       <div class="subhero__text">
         ${krumen({ name: 'Start', href: '#top' }, { name: 'Kontakt' })}
-        <h1 id="h1">Angebot anfordern</h1>
+        <h1 id="h1">Angebot anfragen</h1>
         <p class="subhero__lead">Beschreiben Sie Ihr Objekt, wir melden uns innerhalb eines Werktags und vereinbaren die Begehung.</p>
       </div>
     </section>
@@ -266,7 +266,7 @@ ${kontaktband}`;
   ${kontakt.replace(/<h1 id="h-kontakt"/, '<h2 id="h-kontakt"').replace('Werktags.</h1>', 'Werktags.</h2>')}
   ${ablauf}
 `;
-  fs.writeFileSync('kontakt.html', seite({ title: 'Angebot anfordern | MM Cleaner Gebäudereinigung', desc: 'Angebot für Gebäudereinigung in Philippsburg und Umgebung anfordern. Wir melden uns innerhalb eines Werktags und vereinbaren die Begehung.', main }));
+  fs.writeFileSync('kontakt.html', seite({ title: 'Angebot anfragen | MM Cleaner Gebäudereinigung', desc: 'Angebot für Gebäudereinigung in Philippsburg und Umgebung anfordern. Wir melden uns innerhalb eines Werktags und vereinbaren die Begehung.', main }));
 }
 
 // Über uns

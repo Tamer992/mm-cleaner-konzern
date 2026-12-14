@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0a2a45">
 <link rel="icon" href="logo/favicon.png" type="image/png">
 <link rel="preload" href="fonts/MonaSans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/stil.css?v=36">
+<link rel="stylesheet" href="css/stil.css?v=37">
 <script src="js/js.js"></script>
 </head>
 <body>
@@ -17,14 +17,7 @@
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
 <div class="kopfblock" id="kopfblock">
-  <div class="util">
-    <div>
-      <div class="util__innen wrap">
-        <span>Kundenservice <a href="tel:+4917658862041">0176 58862041</a></span>
-        <span class="util__rechts"><a href="mailto:info@mmcleaner.de">info@mmcleaner.de</a><a href="index.html#gebiet">Einsatzgebiet</a></span>
-      </div>
-    </div>
-  </div>
+
 
   <header class="kopf" id="kopf">
     <div class="kopf__innen wrap">
@@ -36,14 +29,14 @@
       <nav class="nav" aria-label="Hauptmenü">
         <ul>
           <li><button type="button" class="nav__mega" aria-expanded="false" aria-controls="mega">Leistungen<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></li>
+          <li><a href="ueber-uns.html">Über MM Cleaner</a></li>
           <li><a href="index.html#referenzen">Referenzen</a></li>
-          <li><a href="index.html#branchen">Branchen</a></li>
-          <li><a href="index.html#ablauf">Ablauf</a></li>
-          <li><a href="index.html#fragen">Fragen</a></li>
+          <li><a href="index.html#gebiet">Einsatzgebiet</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
       </nav>
       <a class="kopf__wa" href="https://wa.me/4917658862041" aria-label="WhatsApp"><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M187.3,159.06A36.09,36.09,0,0,1,152,188a84.09,84.09,0,0,1-84-84A36.09,36.09,0,0,1,96.94,68.7,12,12,0,0,1,110,75.1l11.48,23a12,12,0,0,1-.75,12l-8.52,12.78a44.56,44.56,0,0,0,20.91,20.91l12.78-8.52a12,12,0,0,1,12-.75l23,11.48A12,12,0,0,1,187.3,159.06ZM236,128A108,108,0,0,1,78.77,224.15L46.34,235A20,20,0,0,1,21,209.66l10.81-32.43A108,108,0,1,1,236,128Zm-24,0A84,84,0,1,0,55.27,170.06a12,12,0,0,1,1,9.81l-9.93,29.79,29.79-9.93a12.1,12.1,0,0,1,3.8-.62,12,12,0,0,1,6,1.62A84,84,0,0,0,212,128Z"/></svg></a>
-      <a class="btn btn--klein kopf__btn" href="kontakt.html"><span>Angebot anfordern</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6H17M12 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+      <a class="btn btn--klein kopf__btn" href="kontakt.html"><span>Angebot anfragen</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6H17M12 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
 
       <button class="menuknopf" type="button" aria-expanded="false" aria-controls="menue">
         <span class="menuknopf__text">Menü</span>
@@ -53,18 +46,10 @@
 
     <div class="mega" id="mega" inert>
       <div class="mega__innen wrap">
-        <div class="mega__intro">
-          <p class="mega__titel">Leistungen</p>
-          <p>Fünf Leistungen. Ein Vertrag, ein Ansprechpartner.</p>
-          <a class="textlink" href="index.html#leistungen"><span>Alle Leistungen</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6H17M12 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
-        </div>
-        <ul class="mega__liste">
-          <li><a href="unterhaltsreinigung.html"><span>Unterhaltsreinigung</span><small>Früh, abends oder nachts</small></a></li>
-          <li><a href="glas-und-fassade.html"><span>Glas und Fassade</span><small>Auch in der Höhe</small></a></li>
-          <li><a href="sanitaer-und-hygiene.html"><span>Sanitär und Hygiene</span><small>Nach Hygieneplan</small></a></li>
-          <li><a href="grund-und-sonderreinigung.html"><span>Grund- und Sonderreinigung</span><small>Nach Umbau, Auszug oder Wasserschaden</small></a></li>
-          <li><a href="aussenanlagen-und-winterdienst.html"><span>Außenanlagen und Winterdienst</span><small>Räumen und Streuen ab 4 Uhr</small></a></li>
-        </ul>
+        <div class="mega__gruppe"><p class="mega__titel">Regelmäßig</p><a href="unterhaltsreinigung.html">Unterhaltsreinigung</a><a href="sanitaer-und-hygiene.html">Sanitär und Hygiene</a></div>
+        <div class="mega__gruppe"><p class="mega__titel">Glas und Außen</p><a href="glas-und-fassade.html">Glas und Fassade</a><a href="aussenanlagen-und-winterdienst.html">Außenanlagen und Winterdienst</a></div>
+        <div class="mega__gruppe"><p class="mega__titel">Nach Anlass</p><a href="grund-und-sonderreinigung.html">Grund- und Sonderreinigung</a></div>
+        <a class="mega__bild" href="index.html#leistungen"><img src="bilder/kita-boden.jpg" width="1080" height="804" decoding="async" alt="Kita-Eingangsbereich mit glänzend gepflegtem Boden"><span>Alle Leistungen im Überblick</span></a>
       </div>
     </div>
   </header>
@@ -74,13 +59,12 @@
   <nav class="wrap" aria-label="Mobiles Menü">
     <ul>
       <li><a href="index.html#leistungen">Leistungen</a></li>
+      <li><a href="ueber-uns.html">Über MM Cleaner</a></li>
       <li><a href="index.html#referenzen">Referenzen</a></li>
-      <li><a href="index.html#branchen">Branchen</a></li>
-      <li><a href="index.html#ablauf">Ablauf</a></li>
       <li><a href="index.html#gebiet">Einsatzgebiet</a></li>
-      <li><a href="index.html#fragen">Fragen</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
     </ul>
-    <a class="btn" href="kontakt.html"><span>Angebot anfordern</span></a>
+    <a class="btn" href="kontakt.html"><span>Angebot anfragen</span></a>
     <p class="menue__tel">Kundenservice <a href="tel:+4917658862041">0176 58862041</a></p>
   </nav>
 </div>
@@ -156,7 +140,7 @@
       </div>
       <div class="kontaktband__rechts">
         <a class="kontaktband__nummer" href="tel:+4917658862041">0176 58862041</a>
-        <a class="btn" href="kontakt.html"><span>Angebot anfordern</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6H17M12 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <a class="btn" href="kontakt.html"><span>Angebot anfragen</span><svg viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6H17M12 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
       </div>
     </div>
   </section>
@@ -189,7 +173,7 @@
         <li><a href="index.html#fragen">Fragen</a></li>
       </ul></nav>
       <nav aria-label="Service im Fuß"><h2>Service</h2><ul>
-        <li><a href="kontakt.html">Angebot anfordern</a></li>
+        <li><a href="kontakt.html">Angebot anfragen</a></li>
         <li><a href="tel:+4917658862041">Kundenservice anrufen</a></li>
         <li><a href="https://wa.me/4917658862041">WhatsApp</a></li>
         <li><a href="impressum.html">Impressum</a></li>
@@ -209,6 +193,6 @@
 </div>
 
 
-<script src="js/app.js?v=36" defer></script>
+<script src="js/app.js?v=37" defer></script>
 </body>
 </html>

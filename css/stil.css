@@ -718,3 +718,18 @@ h3 { font-size: clamp(1.25rem, 1.05rem + .6vw, 1.5rem); font-weight: 600; line-h
 }
 @media (max-width: 480px) { .subhero h1 { font-size: 1.75rem; } }
 @media (max-width: 860px) { .subhero__bild { margin-right: 0; } }
+
+/* ---------- Kopfzeile Aufbau wie Ankatec (14.12.2026) ---------- */
+.kopf__innen { min-height: 76px; gap: 1.5rem; }
+.nav ul { gap: 2rem; }
+.kopf .nav a, .kopf .nav__mega { font-size: 1.25rem; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+.nav__mega svg { display: none; }
+.mega__innen { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.2fr); gap: var(--s4); padding-block: var(--s4); align-items: start; }
+.mega__gruppe { display: grid; justify-items: start; gap: 2px; }
+.mega__gruppe .mega__titel { font-size: .9375rem; font-weight: 600; color: var(--grau); margin-bottom: var(--s1); }
+.mega__gruppe a { padding-block: 10px; font-weight: 700; font-size: 1.125rem; text-decoration: none; transition: color .2s ease, transform .2s var(--ease-out); }
+.mega__bild { display: grid; gap: var(--s1); font-weight: 700; text-decoration: none; }
+.mega__bild img { width: 100%; height: 180px; object-fit: cover; }
+@media (hover: hover) and (pointer: fine) { .mega__gruppe a:hover { color: var(--akzent); transform: translateX(4px); } .mega__bild:hover { color: var(--akzent); } }
+@media (min-width: 1061px) and (max-width: 1420px) { .kopf__wa { display: none; } .kopf__innen { gap: 1rem; } .nav ul, .kopf .nav ul { gap: 1.25rem; } .kopf .nav a, .kopf .nav__mega { font-size: 1.0625rem; } }
+@media (min-width: 1061px) and (max-width: 1200px) { .nav ul, .kopf .nav ul { gap: .875rem; } .kopf .nav a, .kopf .nav__mega { font-size: .9375rem; } .logo__zusatz { display: none; } }
