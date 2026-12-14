@@ -473,7 +473,7 @@ h3 { font-size: clamp(1.25rem, 1.05rem + .6vw, 1.5rem); font-weight: 600; line-h
 .kopf .nav a, .kopf .nav__mega { color: var(--tinte); font-weight: 700; font-size: 1.0625rem; }
 .kopf .btn, .menue .btn { border-radius: 999px; }
 .kopf__wa { display: grid; place-items: center; width: 44px; height: 44px; flex: none; color: var(--tinte); transition: color .2s ease, transform .16s var(--ease-out); }
-.kopf__wa .ic { width: 22px; height: 22px; }
+.kopf__wa .ic { width: 30px; height: 30px; }
 .kopf__wa:active { transform: scale(.94); }
 @media (hover: hover) and (pointer: fine) { .kopf__wa:hover { color: var(--akzent); } }
 @media (max-width: 1060px) { .kopf__wa { display: none; } }
