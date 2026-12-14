@@ -197,7 +197,6 @@ for (const L of LEISTUNGEN) {
         </div>
       </div>
       <figure class="subhero__bild">
-        <div class="ebene ebene--hinten" aria-hidden="true"></div>
         <img class="ebene ebene--vorn" src="bilder/${L.foto}" width="1080" height="805" alt="${L.alt}" decoding="async">
       </figure>
     </section>

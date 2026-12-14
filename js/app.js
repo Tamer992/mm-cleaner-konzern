@@ -108,6 +108,19 @@
     });
   }
 
+  const buehne = d.querySelector('.band--hero');
+  if (buehne && !reduce && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const ziele = buehne.querySelectorAll('.nachweis, .band__foto');
+    let x = 0, y = 0, wartet = false;
+    const male = () => { wartet = false; ziele.forEach((el) => { el.style.setProperty('--mx', x); el.style.setProperty('--my', y); }); };
+    const setze = (nx, ny) => { x = nx; y = ny; if (!wartet) { wartet = true; requestAnimationFrame(male); } };
+    buehne.addEventListener('pointermove', (e) => {
+      const r = buehne.getBoundingClientRect();
+      setze(((e.clientX - r.left) / r.width * 2 - 1).toFixed(3), ((e.clientY - r.top) / r.height * 2 - 1).toFixed(3));
+    });
+    buehne.addEventListener('pointerleave', () => setze(0, 0));
+  }
+
   const form = d.getElementById('anfrage');
   if (form) {
     form.addEventListener('submit', (e) => {
